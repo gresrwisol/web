@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyn's Matcha</title>
+    <!-- Aesthetic Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <button id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-label="Toggle Navigation Menu">☰</button>
+        <nav id="main-nav">
+            <a href="#tagline">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#menu">Menu &amp; Pricing</a>
+            <a href="#space">Space &amp; Events</a>
+            <a href="#transport">Transport &amp; Hours</a>
+            <a href="#faq">FAQ</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Brand Tagline -->
+        <section id="tagline">
+            <h1>A Little Matcha, A Lot of Happiness.</h1>
+            <img src="images/hero_matcha_banner.png" alt="Lyn's Matcha signature dessert and drink hero banner">
+        </section>
+
+        <!-- 2. About Us -->
+        <section id="about">
+            <h2>About Us</h2>
+            <p>Welcome to matcha’s, a cozy dessert space born from a love for authentic matcha and the warm, comforting charm of Taiwanese café culture.</p>
+            <p>We believe that small sweet moments have a magical way of brightening an ordinary day. From soft, fluffy matcha roll cakes and rich cheesecakes to creamy tiramisu and freshly layered dessert cups, every single treat is thoughtfully handcrafted to bring warmth, comfort, and pure joy to your everyday life.</p>
+            <p>Inspired by gentle sage-green tones, delicate ribbons, and Pinterest-worthy aesthetic touches, matcha’s blends elegant visual presentation with rich, balanced matcha flavors—never too sweet, just comforting and pure.</p>
+            <p>Whether you're stopping by for a quiet afternoon break, catching up with close friends over a cool matcha latte, or celebrating a special occasion with a whole cake, matcha’s is here to make every moment a little sweeter.</p>
+            <p>Features &amp; commitments: From soft matcha roll cakes to creamy tiramisu and layered dessert cups, every treat is baked fresh daily in small batches with love.</p>
+            <div class="photo-grid">
+                <img src="images/matcha_desserts_grid.png" alt="Freshly handcrafted small batch matcha treats">
+                <img src="images/cafe_interior_space.png" alt="Cozy cafe interior corner">
+                <img src="images/hero_matcha_banner.png" alt="Fresh matcha drinks and roll cake">
+            </div>
+        </section>
+
+        <!-- 3. Menu & Pricing -->
+        <section id="menu">
+            <h2>Menu &amp; Pricing</h2>
+            <p style="text-align: center; font-weight: 600; color: var(--primary-sage-dark); margin-bottom: 1.25rem;">120-190ntd</p>
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="all">All Menu Items</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+            </div>
+            <div class="menu-categories">
+                <img src="images/hero_matcha_banner.png" data-category="drinks" alt="Iced and hot matcha lattes, hojicha lattes, strawberry matcha">
+                <img src="images/matcha_desserts_grid.png" data-category="desserts" alt="Matcha roll cakes, tiramisu, cheesecakes, dessert cups">
+            </div>
+        </section>
+
+        <!-- 4. Space & Events -->
+        <section id="space">
+            <h2>Space &amp; Events</h2>
+            <p>Space Features &amp; Rules: Soft acoustic music and the comforting aroma of freshly baked matcha cakes fill the air, making every visit feel like a warm hug.</p>
+            <p>Regular events: everyday 1pm-9pm</p>
+            <img src="images/cafe_interior_space.png" alt="Cozy cafe space with warm lighting">
+        </section>
+
+        <!-- 5. Transport & Hours (all placeholder data) -->
+        <section id="transport">
+            <h2>Transport &amp; Hours (all placeholder data)</h2>
+            <p>No. 123, Chaofu Rd., Xitun Dist., Taichung City 407, Taiwan</p>
+            <div class="map-placeholder">
+                <strong>📍 Location Map Placeholder</strong>
+                <span>Official location map to be embedded upon launch</span>
+            </div>
+        </section>
+
+        <!-- 6. FAQ -->
+        <section id="faq">
+            <h2>FAQ</h2>
+            <p style="font-weight: 600; color: var(--primary-sage-dark);">Policies: Whole cake orders must be placed at least 2–3 days in advance.</p>
+            <p>FAQ (Q/A):</p>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span>Q1. What desserts does matcha’s offer?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>We offer a selection of matcha cakes, matcha roll cakes, tiramisu, dessert cups, cheesecakes, and other sweet creations.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span>Q2. Do you offer drinks?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Yes! Our proposed menu includes iced and hot matcha lattes, hojicha lattes, and strawberry matcha.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span>Q3. Can I order a whole cake for a birthday or celebration?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Whole-cake orders are planned as part of our dessert offering. Please contact us to confirm available flavors, sizes, prices, and ordering arrangements.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span>Q4. Do you accept advance orders?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Please contact us through our official ordering channel to check availability and any advance-order requirements.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span>Q5. Where is matcha’s located?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Our official location and directions will be announced once confirmed.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span>Q6. What are your opening hours?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Our opening hours will be published on our official website and social media once finalized.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">
+                    <span>Q7. Are your desserts suitable for people with dietary restrictions?</span>
+                    <span class="faq-icon">+</span>
+                </button>
+                <div class="faq-answer">
+                    <p>Ingredients and allergen information should be confirmed for each product. Please contact us before ordering if you have any allergies or dietary requirements.</p>
+                </div>
+            </div>
+            <img src="images/matcha_desserts_grid.png" alt="Whole cake order box decoration" style="margin-top: 1.25rem;">
+        </section>
+    </main>
+
+    <footer>
+        <p>A Little Matcha, A Lot of Happiness.</p>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
